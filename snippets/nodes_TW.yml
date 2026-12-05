@@ -25,3 +25,12 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
+- auth: YlijfGmWucFyK7CWFSvhzNw9
+  name: 12|🇹🇼 台湾4|@ripaojiedian
+  password: YlijfGmWucFyK7CWFSvhzNw9
+  port: 443
+  server: sky1.tw.fastline0927.com
+  skip-cert-verify: true
+  sni: sky1.tw.fastline0927.com
+  type: hysteria2
+  udp: true

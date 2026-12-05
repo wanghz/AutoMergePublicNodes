@@ -1,1 +1,10 @@
-proxies: []
+proxies:
+- auth: UTMHi2CdZDhmWKEeBcdL9r3q
+  name: 12|🇸🇬 新加坡2|@ripaojiedian
+  password: UTMHi2CdZDhmWKEeBcdL9r3q
+  port: 443
+  server: 156.59.254.122
+  skip-cert-verify: true
+  sni: sg.zen.fastline0927.com
+  type: hysteria2
+  udp: true
