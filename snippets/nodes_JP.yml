@@ -1,10 +1,1 @@
-proxies:
-- auth: h_JYIv3UPQtWnndOyzshsUNJ
-  name: 12|🇯🇵 日本1|@ripaojiedian
-  password: h_JYIv3UPQtWnndOyzshsUNJ
-  port: 443
-  server: cn2.jp.fastline0927.com
-  skip-cert-verify: true
-  sni: cn2.jp.fastline0927.com
-  type: hysteria2
-  udp: true
+proxies: []
