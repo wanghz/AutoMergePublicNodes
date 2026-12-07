@@ -1,16 +1,6 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 6|United States
-  network: tcp
-  port: '18000'
-  server: 67.220.85.46
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
   name: 9|github.com/freefq - 美国CloudFla...
   network: ws
   port: 8080
@@ -77,12 +67,19 @@ proxies:
     headers:
       Host: server32.beheshtbaneh.com
     path: /
-- auth: Bo9mapZ4CC6Xb4JQyWIWsyoF
-  name: 12|🇺🇸 美国2|@ripaojiedian
-  password: Bo9mapZ4CC6Xb4JQyWIWsyoF
+- name: 12|🇺🇸 美国2|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: ra1.us.fastinterbf.com
+  server: us014.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: ra1.us.fastinterbf.com
-  type: hysteria2
+  sni: us014.fjolskylduoryggisverndar.com
+  type: anytls
+  udp: true
+- name: 12|🇺🇸 美国|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: us010.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  sni: us010.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true

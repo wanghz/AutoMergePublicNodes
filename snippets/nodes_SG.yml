@@ -1,1 +1,9 @@
-proxies: []
+proxies:
+- name: 12|🇸🇬 新加坡|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: sg001.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  sni: sg001.fjolskylduoryggisverndar.com
+  type: anytls
+  udp: true

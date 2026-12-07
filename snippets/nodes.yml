@@ -1,28 +1,52 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 3|Japan
-  network: ws
-  port: 80
-  server: 172.111.146.64
+  name: 4|États Unis
+  network: tcp
+  port: '22324'
+  server: 66.163.117.58
   servername: ''
   tls: false
   type: vmess
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
-  ws-opts:
-    headers:
-      Host: ''
-    path: /vmess/
+  uuid: 04621bae-ab36-11ec-b909-0242ac120002
 - alterId: 0
   cipher: auto
-  name: 6|United States
-  network: tcp
-  port: '18000'
-  server: 67.220.85.46
+  name: 4|未命名
+  network: ws
+  port: 443
+  server: vps123.kbxa.top
   servername: ''
-  tls: false
+  tls: true
   type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  uuid: cd07d6e6-f631-4757-a03c-b8727c568c85
+  ws-opts:
+    headers:
+      Host: vps123.kbxa.top
+    path: /123
+- alterId: 0
+  cipher: auto
+  name: '5|未命名 #1'
+  network: ws
+  port: '443'
+  server: rush-w1niu.teeopp.online
+  servername: rush-w1niu.teeopp.online
+  tls: true
+  type: vmess
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    headers:
+      Host: rush-w1niu.teeopp.online
+    path: /video/v4sx3q/zxzrurkc.m3u8
+- alterId: 0
+  cipher: auto
+  name: 5|英国
+  network: tcp
+  port: '2053'
+  server: 51.38.71.147
+  servername: node-uk.connectsuite.org
+  tls: true
+  type: vmess
+  uuid: 72f2cbe4-2874-45b7-b6aa-b93077c10c72
 - cipher: aes-256-gcm
   name: 7|nl|e1f5|puddincat07@Telegram
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -257,7 +281,7 @@ proxies:
       Host: server32.beheshtbaneh.com
     path: /
 - cipher: aes-256-cfb
-  name: 10|未命名
+  name: '10|未命名 #2'
   password: amazonskr05
   port: 443
   server: 47.129.174.107
@@ -311,57 +335,59 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- auth: kmFFq58o-3S3CApfRMdeNjnA
-  name: 12|🇹🇼 台湾4|@ripaojiedian
-  password: kmFFq58o-3S3CApfRMdeNjnA
+- name: 12|🇩🇪 德国|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: sky2.tw.fastline0927.com
+  server: de004.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: sky2.tw.fastline0927.com
-  type: hysteria2
+  sni: de004.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-- auth: VY9hhRzFmJB5-lsWGx7BZwop
-  name: 12|🇹🇼 台湾7|@ripaojiedian
-  password: VY9hhRzFmJB5-lsWGx7BZwop
+- name: 12|🇬🇧 英国|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: se1.tw.fastline0927.com
+  server: gb002.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: se1.tw.fastline0927.com
-  type: hysteria2
+  sni: gb002.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-- auth: APvw2anQUzbMc2SW8xa4dlyC
-  name: 12|🇹🇼 台湾9|@ripaojiedian
-  password: APvw2anQUzbMc2SW8xa4dlyC
+- name: 12|🇬🇧 英国2|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: xw600.tw.fastinterbf.com
+  server: gb011.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: xw600.tw.fastinterbf.com
-  type: hysteria2
+  sni: gb011.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-- auth: Bo9mapZ4CC6Xb4JQyWIWsyoF
-  name: 12|🇺🇸 美国2|@ripaojiedian
-  password: Bo9mapZ4CC6Xb4JQyWIWsyoF
+- name: 12|🇸🇬 新加坡|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: ra1.us.fastinterbf.com
+  server: sg001.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: ra1.us.fastinterbf.com
-  type: hysteria2
+  sni: sg001.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-- auth: N1_cT1DWTo8QV5q0GckpOynd
-  name: 12|🇲🇾 马来西亚2|@ripaojiedian
-  password: N1_cT1DWTo8QV5q0GckpOynd
+- name: 12|🇺🇸 美国2|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: 156.59.62.115
+  server: us014.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: my.zen.fastline0927.com
-  type: hysteria2
+  sni: us014.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-- auth: N9kW-AdFjlHU9gmKKqGa0bxN
-  name: 12|🇰🇷 韩国2|@ripaojiedian
-  password: N9kW-AdFjlHU9gmKKqGa0bxN
+- name: 12|🇺🇸 美国|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: se1.kr.fastline0927.com
+  server: us010.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: se1.kr.fastline0927.com
-  type: hysteria2
+  sni: us010.fjolskylduoryggisverndar.com
+  type: anytls
+  udp: true
+- name: 12|🇭🇰 香港|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: hk002.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  sni: hk002.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true

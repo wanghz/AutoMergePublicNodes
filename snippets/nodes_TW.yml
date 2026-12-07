@@ -25,30 +25,3 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- auth: kmFFq58o-3S3CApfRMdeNjnA
-  name: 12|🇹🇼 台湾4|@ripaojiedian
-  password: kmFFq58o-3S3CApfRMdeNjnA
-  port: 443
-  server: sky2.tw.fastline0927.com
-  skip-cert-verify: true
-  sni: sky2.tw.fastline0927.com
-  type: hysteria2
-  udp: true
-- auth: VY9hhRzFmJB5-lsWGx7BZwop
-  name: 12|🇹🇼 台湾7|@ripaojiedian
-  password: VY9hhRzFmJB5-lsWGx7BZwop
-  port: 443
-  server: se1.tw.fastline0927.com
-  skip-cert-verify: true
-  sni: se1.tw.fastline0927.com
-  type: hysteria2
-  udp: true
-- auth: APvw2anQUzbMc2SW8xa4dlyC
-  name: 12|🇹🇼 台湾9|@ripaojiedian
-  password: APvw2anQUzbMc2SW8xa4dlyC
-  port: 443
-  server: xw600.tw.fastinterbf.com
-  skip-cert-verify: true
-  sni: xw600.tw.fastinterbf.com
-  type: hysteria2
-  udp: true
