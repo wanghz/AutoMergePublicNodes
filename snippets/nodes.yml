@@ -1,17 +1,31 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 4|États Unis
+  name: 3|未命名
+  network: ws
+  port: '8443'
+  server: www.nextkyc.com
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: 4|Malaisie
   network: tcp
-  port: '18000'
-  server: 67.220.85.46
+  port: '10000'
+  server: 47.250.135.244
   servername: ''
   tls: false
   type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
 - alterId: 0
   cipher: auto
-  name: 4|未命名
+  name: '5|未命名 #1'
   network: ws
   port: 443
   server: rush-6it6b.teeopp.quest
@@ -25,28 +39,24 @@ proxies:
     path: /video/kz49hf/gbin5jve.m3u8
 - alterId: 0
   cipher: auto
-  name: '5|未命名 #1'
-  network: ws
-  port: '443'
-  server: rush-w1niu.teeopp.online
-  servername: rush-w1niu.teeopp.online
-  tls: true
-  type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: rush-w1niu.teeopp.online
-    path: /video/v4sx3q/zxzrurkc.m3u8
-- alterId: 0
-  cipher: auto
-  name: 6|South Korea
+  name: 6|United States
   network: raw
-  port: '443'
-  server: 140.238.2.250
+  port: '18000'
+  server: 38.91.107.49
   servername: ''
   tls: false
   type: vmess
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: 6|Singapore
+  network: tcp
+  port: '47630'
+  server: 43.228.126.187
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9e5c6ebf-35f9-49a3-9f12-cba2b7cdbccb
 - cipher: aes-256-gcm
   name: 7|nl|e1f5|puddincat07@Telegram
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -108,12 +118,12 @@ proxies:
   server: 202.50.253.90
   type: ss
 - client-fingerprint: chrome
-  name: 7|xx|14f5|puddincat07@Telegram
-  password: d7563108-615c-4338-a7bd-77f359869a4a
-  port: 20028
-  server: sclass-b1.catcat321.com
+  name: 7,12|🇹🇼 台湾1|@ripaojiedian
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
   skip-cert-verify: true
-  sni: hk.catxstar.com
+  sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
 - cipher: chacha20-ietf
@@ -357,37 +367,5 @@ proxies:
   server: gb011.fjolskylduoryggisverndar.com
   skip-cert-verify: true
   sni: gb011.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- name: 12|🇸🇬 新加坡|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: sg001.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: sg001.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- name: 12|🇺🇸 美国2|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: us014.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: us014.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- name: 12|🇺🇸 美国|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: us010.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: us010.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- name: 12|🇭🇰 香港|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: hk002.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: hk002.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
