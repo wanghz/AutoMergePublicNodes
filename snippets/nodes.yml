@@ -1,65 +1,21 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 3,4|Royaume-Uni
-  network: tcp
-  port: '180'
-  server: 82.198.246.97
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: d13fc2f5-3e05-4795-81eb-44143a09e552
-- alterId: 0
-  cipher: auto
-  name: 4|États Unis
-  network: tcp
-  port: '22324'
-  server: 216.106.183.35
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 04621bae-ab36-11ec-b909-0242ac120002
-- alterId: 0
-  cipher: auto
-  name: 4|Inde
+  name: 3|Hongkong
   network: ws
-  port: '80'
-  server: 152.67.8.205
+  port: 44867
+  server: 47.244.120.197
   servername: ''
   tls: false
   type: vmess
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
   ws-opts:
     headers:
       Host: ''
-    path: ''
+    path: /arki?ed=2048
 - alterId: 0
   cipher: auto
-  name: 6|未命名
-  network: ws
-  port: '8443'
-  server: 104.17.77.77
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: 6|United States
-  network: tcp
-  port: '18000'
-  server: 84.17.41.2
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: 6|South Korea
+  name: 3|Südkorea
   network: raw
   port: '443'
   server: 140.238.2.250
@@ -67,6 +23,30 @@ proxies:
   tls: false
   type: vmess
   uuid: 41a7089a-040b-4538-8b8d-010902405bde
+- alterId: 0
+  cipher: auto
+  name: 5|日本
+  network: ws
+  port: 80
+  server: 172.111.146.64
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  ws-opts:
+    headers:
+      Host: ''
+    path: /vmess/
+- alterId: 0
+  cipher: auto
+  name: 6|United States
+  network: raw
+  port: '18000'
+  server: 169.197.142.22
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - cipher: aes-256-gcm
   name: 7|nl|e1f5|puddincat07@Telegram
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -128,12 +108,12 @@ proxies:
   server: 202.50.253.90
   type: ss
 - client-fingerprint: chrome
-  name: 7,12|🇭🇰 香港|@ripaojiedian
-  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
-  port: 27110
-  server: hkff.fzvip1.com
+  name: 7,12|🇹🇼 台湾1|@ripaojiedian
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
   skip-cert-verify: true
-  sni: www.biliimg.com
+  sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
 - cipher: chacha20-ietf
@@ -301,7 +281,7 @@ proxies:
       Host: server32.beheshtbaneh.com
     path: /
 - cipher: aes-256-cfb
-  name: '10|未命名 #1'
+  name: 10|未命名
   password: amazonskr05
   port: 443
   server: 47.129.174.107
@@ -355,14 +335,6 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- name: 12|🇩🇪 德国|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: de004.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: de004.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
 - client-fingerprint: chrome
   name: 12|🇭🇰 香港3|@ripaojiedian
   password: 0324fbc29561
@@ -371,4 +343,11 @@ proxies:
   skip-cert-verify: true
   sni: images.ctfassets.net
   type: anytls
+  udp: true
+- cipher: aes-256-gcm
+  name: 12|🇯🇵 日本2|@ripaojiedian
+  password: '123456'
+  port: 5555
+  server: 8.216.8.135
+  type: ss
   udp: true
