@@ -1,10 +1,10 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 3|USA
-  network: tcp
+  name: 3|Singapur
+  network: raw
   port: '18000'
-  server: 38.110.1.246
+  server: 149.88.23.207
   servername: ''
   tls: false
   type: vmess
@@ -306,10 +306,12 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
-- cipher: aes-256-gcm
-  name: 12|🇯🇵 日本2|@ripaojiedian
-  password: '123456'
-  port: 5555
-  server: 8.216.8.135
-  type: ss
+- auth: WYkP20f6ry2XbFsvQV1T4PPR
+  name: 12|🇸🇬 新加坡2|@ripaojiedian
+  password: WYkP20f6ry2XbFsvQV1T4PPR
+  port: 50000
+  server: 13.214.136.57
+  skip-cert-verify: true
+  sni: sg-transit-2.nebulacloud.win
+  type: hysteria2
   udp: true

@@ -1,1 +1,10 @@
-proxies: []
+proxies:
+- auth: WYkP20f6ry2XbFsvQV1T4PPR
+  name: 12|🇸🇬 新加坡2|@ripaojiedian
+  password: WYkP20f6ry2XbFsvQV1T4PPR
+  port: 50000
+  server: 13.214.136.57
+  skip-cert-verify: true
+  sni: sg-transit-2.nebulacloud.win
+  type: hysteria2
+  udp: true
