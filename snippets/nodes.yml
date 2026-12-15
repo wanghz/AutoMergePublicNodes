@@ -3,20 +3,6 @@ proxies:
   cipher: auto
   name: 3|USA
   network: ws
-  port: 20086
-  server: 173.249.209.146
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 3935c2dc-dbb0-43f7-b367-fe89abe87fdf
-  ws-opts:
-    headers:
-      Host: ''
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '3|USA #1'
-  network: ws
   port: '443'
   server: rush-w1niu.teeopp.online
   servername: rush-w1niu.teeopp.online
@@ -27,26 +13,6 @@ proxies:
     headers:
       Host: rush-w1niu.teeopp.online
     path: /video/v4sx3q/zxzrurkc.m3u8
-- alterId: 0
-  cipher: auto
-  name: '3|USA #2'
-  network: tcp
-  port: '18000'
-  server: 38.110.1.246
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: 4|Royaume-Uni
-  network: tcp
-  port: '180'
-  server: 82.198.246.233
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: d13fc2f5-3e05-4795-81eb-44143a09e552
 - cipher: aes-256-gcm
   name: 7|nl|e1f5|puddincat07@Telegram
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -107,15 +73,20 @@ proxies:
   port: 19999
   server: 202.50.253.90
   type: ss
-- client-fingerprint: chrome
-  name: 7,12|🇯🇵 日本|@ripaojiedian
-  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
-  port: 27160
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: 7,12|🇰🇷 韩国2|@ripaojiedian
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  port: 27190
   server: f01.fzvip1.com
+  servername: xmfhlpy.com
   skip-cert-verify: true
   sni: www.biliimg.com
+  tls: true
   type: trojan
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: chacha20-ietf
   name: 7|nl|3eaa|puddincat07@Telegram
   obfs: tls1.2_ticket_auth
@@ -301,15 +272,6 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 12|🇭🇰 香港2|@ripaojiedian
-  password: 2902c46c8493
-  port: 443
-  server: ibsdsf.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
   name: 12|🇹🇼 台湾2|@ripaojiedian
   password: 0324fbc29561
   port: 443
@@ -336,11 +298,51 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 12|🇭🇰 香港3|@ripaojiedian
-  password: 0324fbc29561
+  name: 12|🇭🇰 香港|@ripaojiedian
+  password: 2902c46c8493
   port: 443
-  server: 5641sdds.df6h451rh.xin
+  server: 56481.df6h451rh.xin
   skip-cert-verify: true
   sni: images.ctfassets.net
   type: anytls
   udp: true
+- alterId: 0
+  cipher: auto
+  name: 13|新加坡|@ripaojiedian
+  network: tcp
+  port: '11371'
+  server: 178.83.114.96
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 13|新加坡2|@ripaojiedian
+  network: tcp
+  port: '1270'
+  server: 178.83.114.62
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 13|香港3|@ripaojiedian
+  network: tcp
+  port: '11371'
+  server: 151.247.44.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 13|香港1|@ripaojiedian
+  network: tcp
+  port: '1270'
+  server: 151.247.44.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
