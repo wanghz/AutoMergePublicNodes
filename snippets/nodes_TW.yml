@@ -29,8 +29,8 @@ proxies:
   cipher: auto
   name: 13|台湾4|@ripaojiedian
   network: tcp
-  port: '11371'
-  server: 136.176.200.6
+  port: '1270'
+  server: 136.176.200.8
   servername: xmfhlpy.com
   tls: true
   type: vmess
