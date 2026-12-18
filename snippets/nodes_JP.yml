@@ -3,8 +3,8 @@ proxies:
   cipher: auto
   name: 13|日本6|@ripaojiedian
   network: tcp
-  port: '1270'
-  server: 163.8.44.8
+  port: '11371'
+  server: 82.47.148.33
   servername: xmfhlpy.com
   tls: true
   type: vmess
