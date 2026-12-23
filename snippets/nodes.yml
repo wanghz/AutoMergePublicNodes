@@ -3,42 +3,42 @@ proxies:
   cipher: auto
   name: 3|UK
   network: tcp
-  port: '180'
-  server: 82.198.246.37
+  port: '2053'
+  server: node-uk.connectsuite.org
   servername: ''
-  tls: false
+  tls: true
   type: vmess
-  uuid: d13fc2f5-3e05-4795-81eb-44143a09e552
+  uuid: 72f2cbe4-2874-45b7-b6aa-b93077c10c72
 - alterId: 0
   cipher: auto
-  name: 5|香港
+  name: 4|Japon
   network: ws
-  port: 44867
-  server: 47.244.120.197
-  servername: ''
-  tls: false
+  port: '13118'
+  server: 140.83.57.20
+  servername: sg.11160321.de5.net
+  tls: true
   type: vmess
-  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+  uuid: 1f01e389-fbcb-494c-e46a-210ec36329c2
   ws-opts:
     headers:
-      Host: ''
-    path: /arki?ed=2048
+      Host: sg.11160321.de5.net
+    path: /
 - alterId: 0
   cipher: auto
-  name: 5|アメリカ
+  name: 5|シンガポール
   network: tcp
-  port: '443'
-  server: 165.140.216.142
+  port: '59121'
+  server: 129.226.157.220
   servername: ''
   tls: false
   type: vmess
-  uuid: b65a2d69-5634-42a2-e4be-54e8a6176900
+  uuid: d9865d63-d95c-454b-ba07-8e88b838a801
 - alterId: 0
   cipher: auto
   name: 6|United Kingdom
   network: tcp
   port: '180'
-  server: 82.198.246.97
+  server: 82.198.246.37
   servername: ''
   tls: false
   type: vmess
@@ -107,12 +107,12 @@ proxies:
   cipher: auto
   client-fingerprint: chrome
   name: 7,12|🇺🇸 美国4|@ripaojiedian
-  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  password: dd2f6b2f-2813-4670-8019-dc557bec628e
   port: 1270
-  server: 82.110.49.17
+  server: 176.116.35.17
   servername: xmfhlpy.com
   skip-cert-verify: true
-  sni: www.biliimg.com
+  sni: www.lamer.com
   tls: true
   type: vmess
   udp: true
@@ -328,15 +328,6 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 12|🇭🇰 香港|@ripaojiedian
-  password: 2902c46c8493
-  port: 443
-  server: 56481.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
   name: 12|🇭🇰 香港3|@ripaojiedian
   password: 2902c46c8493
   port: 443
@@ -346,75 +337,18 @@ proxies:
   type: anytls
   udp: true
 - cipher: aes-256-gcm
-  name: 12|🇨🇦 加拿大|@ripaojiedian
+  name: 12|🇺🇸 美国5|@ripaojiedian
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.144
+  server: 216.122.186.45
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 12|🇸🇬 新加坡3|@ripaojiedian
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.142.209
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 13|加拿大2|@ripaojiedian
-  network: tcp
-  port: '11371'
-  server: 178.93.212.96
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 13|加拿大3|@ripaojiedian
-  network: tcp
-  port: '1270'
-  server: 178.93.212.143
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 13|印度|@ripaojiedian
-  network: tcp
-  port: '11371'
-  server: 155.117.141.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 13|新加坡|@ripaojiedian
-  network: tcp
-  port: '1270'
-  server: 158.173.142.208
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 13|新加坡2|@ripaojiedian
-  network: tcp
-  port: '1270'
-  server: 151.247.107.35
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 13|美国4|@ripaojiedian
   network: tcp
   port: '1270'
-  server: 82.110.49.17
+  server: 176.116.35.17
   servername: xmfhlpy.com
   tls: true
   type: vmess
