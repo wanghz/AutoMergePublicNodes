@@ -2,9 +2,9 @@ proxies:
 - alterId: 0
   cipher: auto
   name: 3|USA
-  network: tcp
+  network: raw
   port: '18000'
-  server: 67.220.85.46
+  server: 67.220.95.3
   servername: ''
   tls: false
   type: vmess
