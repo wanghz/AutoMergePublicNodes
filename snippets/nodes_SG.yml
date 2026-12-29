@@ -1,10 +1,11 @@
 proxies:
-- client-fingerprint: chrome
-  name: 12|🇸🇬 新加坡2|@ripaojiedian
-  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
-  port: 24200
-  server: hk-1.fzvip1.com
-  skip-cert-verify: true
-  sni: www.lamer.com.sg
-  type: anytls
-  udp: true
+- alterId: 0
+  cipher: auto
+  name: 6|Singapore
+  network: tcp
+  port: '47630'
+  server: 43.228.126.187
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9e5c6ebf-35f9-49a3-9f12-cba2b7cdbccb
